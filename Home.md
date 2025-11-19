@@ -46,6 +46,6 @@ This project demonstrates a production-ready **3-Tier Architecture**:
 
 ## Documentation Index
 
-* **[Technical Architecture]([text](url)):** Deep dive into the Spring Boot backend and Data Model.
-* **[Map Calibration & Editor](link-to-editor-page):** How we solved the coordinate mismatch problem.
+* **[Custom Map Editor](https://github.com/paul-anthony-oneill/arc-raiders-planner/wiki/Custom-Map-Editor-&-Zone-Management):** How I tackled creating map zones as visual polygons.
+* **[Coordinate Calibration Tool](https://github.com/paul-anthony-oneill/arc-raiders-planner/wiki/Coordinate-Calibration-Tool):** How I solved the coordinate mismatch problem.
 * **[Setup Guide](link-to-setup-page):** Instructions for running the app locally with Docker.
